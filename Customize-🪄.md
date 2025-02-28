@@ -17,6 +17,8 @@ export CAPSULE_PROMPT_DIR_BG="4"                # blue
 export CAPSULE_PROMPT_TIMER_FG="0"              # black
 export CAPSULE_PROMPT_TIMER_BG="6"              # cyan
 export CAPSULE_PROMPT_DELIMTER_FG="12"          # grey
+export CAPSULE_PROMPT_SUCCESS="2"               # green
+export CAPSULE_PROMPT_FAILURE="1"               # red
 
 CAPSULE_PROMPT_GIT_DIRTY_SLANTS=""              # (optional [also activates double slants])
 
