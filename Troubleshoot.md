@@ -1,3 +1,8 @@
+* [Iterm2](#iterm2)
+* [VSCode](#vscode)
+
+---
+
 ## Iterm2
 Make sure to disable the option to brighten bold text:
 ![Frame 7](https://github.com/user-attachments/assets/86403afd-2937-40ce-bc2a-dcd47fa70ea4)
